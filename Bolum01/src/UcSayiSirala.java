@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class UcSayiSirala {
 	public static void main(String[] args) {
 		Scanner tarayici = new Scanner("7 3 5");
-		System.out.print("Uc tamsayi girin: ");
+		System.out.print("Uc tam sayi girin: ");
 		int birinci = tarayici.nextInt();
 		int ikinci = tarayici.nextInt();
 		int ucuncu = tarayici.nextInt();
@@ -22,11 +22,11 @@ public class UcSayiSirala {
 			if (birinci <= ikinci) System.out.println(birinci + " " + ikinci);
 			else                   System.out.println(ikinci + " " + birinci);
 		}
-		// Uc tamsayi girin: 3 5 7
+		// Uc tam sayi girin: 3 5 7
 		tarayici.close();
 	}
 }
 
 /* Beklenen cikti:
-Uc tamsayi girin: 3 5 7
+Uc tam sayi girin: 3 5 7
 */

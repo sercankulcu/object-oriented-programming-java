@@ -1,7 +1,7 @@
 // Ornek: DiziOrnegi. Dizi tanimlama, elemanlara deger atama, erisme ve dongu ile yazdirma.
 public class DiziOrnegi {
 	public static void main(String[] args) {
-		// Bir diziyi tanimlama: 5 elemanli bir tamsayi dizisi
+		// Bir diziyi tanimlama: 5 elemanli bir tam sayi dizisi
 		int[] sayilar = new int[5];
 		// Dizinin elemanlarina deger atama
 		sayilar[0] = 10;

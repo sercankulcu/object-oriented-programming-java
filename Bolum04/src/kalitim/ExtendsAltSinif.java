@@ -6,13 +6,13 @@ public class ExtendsAltSinif {
 
 	// Temel sinif (ust sinif)
 	public static class Sekil {
-		// Temel sinifa ait nitelik ve metotlar
+		// Temel sinifa ait alan ve metotlar
 		// ...
 	}
 
 	// Yeni sinif (alt sinif), Sekil'den turer
 	public static class Dikdortgen extends Sekil {
-		// Yeni sinifa ait nitelik ve metotlar
+		// Yeni sinifa ait alan ve metotlar
 		// ...
 	}
 

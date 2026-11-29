@@ -35,8 +35,8 @@ public class CanliKilit {
 	}
 
 	public static void main(String[] args) throws InterruptedException {
-		Lock adil = new ReentrantLock(true);  // adil
-		System.out.println("adil mi? " + ((ReentrantLock) adil).isFair());   // adil mi? true
+		Lock kilit = new ReentrantLock(true);  // adil
+		System.out.println("adil mi? " + ((ReentrantLock) kilit).isFair());   // adil mi? true
 
 		Thread t1 = new Thread(CanliKilit::calis);
 		Thread t2 = new Thread(CanliKilit::calis);

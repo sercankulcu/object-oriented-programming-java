@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Klavyeden okuma: nextLine bir satir, nextInt bir tamsayi okur.
+// Klavyeden okuma: nextLine bir satir, nextInt bir tam sayi okur.
 // Klavye yerine sabit girdi: "Ayse Yilmaz" ve "19" yazilmis gibi.
 public class KonsolOkuma {
 	public static void main(String[] args) {

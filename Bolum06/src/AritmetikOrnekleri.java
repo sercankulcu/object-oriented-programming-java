@@ -1,7 +1,7 @@
 import java.math.BigDecimal;
 import java.util.Random;
 
-// Aritmetik ornekleri: tamsayi bolmede sifir hatasi, double'da NaN/Infinity
+// Aritmetik ornekleri: tam sayi bolmede sifir hatasi, double'da NaN/Infinity
 // (hata yok), Math.addExact tasmasi, Random.nextInt(0), BigDecimal sifira bolme.
 public class AritmetikOrnekleri {
 	public static void main(String[] args) {

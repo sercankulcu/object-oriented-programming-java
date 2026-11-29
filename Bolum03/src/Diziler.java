@@ -25,7 +25,7 @@ public class Diziler {
 
 	// Dizi Tanimlama: VeriTipi[] diziAdi = new VeriTipi[diziBoyutu];
 	static void diziTanimlama() {
-		int[] sayilar = new int[5];      // 5 tamsayi
+		int[] sayilar = new int[5];      // 5 tam sayi
 		double[] olcum = new double[100]; // 100 ondalik
 		String[] isimler = new String[30];
 		int n = 12;

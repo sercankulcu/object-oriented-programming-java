@@ -1,11 +1,11 @@
 package kalitim;
 
-// Hayvan ve Kopek: Kopek ortak nitelikleri Hayvan'dan alir, konus()'u
+// Hayvan ve Kopek: Kopek ortak alanlari Hayvan'dan alir, konus()'u
 // gecersiz kilar ve yalnizca kendine ozgu topOyna()'yi ekler.
 public class HayvanKopek {
 
 	public static class Hayvan {
-		private String isim;     // ortak nitelikler
+		private String isim;     // ortak alanlar
 		private int yas;
 		private double saglik;
 
